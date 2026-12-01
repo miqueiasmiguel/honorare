@@ -359,7 +359,7 @@ SegundoAuxiliar_Apartamento_NaoDobra
 
 ### Documentação
 
-`docs/DOMINIO.md` — atualizar:
+`docs/DOMAIN.md` — atualizar:
 
 - Seção **"Dobra por acomodação"**: adicionar nota _"Aplica-se exclusivamente ao cirurgião. Auxiliares, clínico assistente e anestesista em apartamento recebem fator 1,0."_
 - Seção **"Ordem dos modifiers no pipeline"** passo 4: trocar para _"Acomodação: `Apartamento && Posicao == Cirurgiao` → ×2.0; demais → ×1.0"_

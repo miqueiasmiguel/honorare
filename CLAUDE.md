@@ -638,7 +638,7 @@ CSS custom properties (`var(--...)`) work without any `@use` — they're global.
 
 ## Key Architectural Constraints
 
-These are firm decisions (see `docs/DECISOES.md` for full rationale):
+These are firm decisions (see `docs/DECISIONS.md` for full rationale):
 
 - **No CQRS, MediatR, Repository pattern, or AutoMapper.** A direct service → `AppDbContext` flow is preferred.
 - **Single `AppDbContext`** with EF Core configurations organized per bounded context.
@@ -682,7 +682,7 @@ The core of the product. A procedure's expected payment is:
 valor_item = valor_base × deflator × Π(multiplicadores_aplicáveis)
 ```
 
-Applicable multipliers include: accommodation type (enfermaria vs. apartamento), urgency surcharge, laparoscopy surcharge, number of auxiliary surgeons (each with its own deflator), and anesthesia porte. See `docs/DOMINIO.md` for the full rule set.
+Applicable multipliers include: accommodation type (enfermaria vs. apartamento), urgency surcharge, laparoscopy surcharge, number of auxiliary surgeons (each with its own deflator), and anesthesia porte. See `docs/DOMAIN.md` for the full rule set.
 
 ## Documentation
 
@@ -690,11 +690,11 @@ All product and architecture decisions live in `docs/`:
 
 | File                      | Contents                                              |
 | ------------------------- | ----------------------------------------------------- |
-| `PROJETO.md`              | Product vision, scope, MVP timeline                   |
-| `ARQUITETURA.md`          | Full tech stack decisions and bounded context details |
-| `DOMINIO.md`              | Glossary, UNIMED pricing rules, special cases         |
-| `DECISOES.md`             | 23 architectural and product decisions with rationale |
-| `PROXIMOS_PASSOS.md`      | Phased backlog (Phase 0–6) with effort estimates      |
+| `PROJECT.md`              | Product vision, scope, MVP timeline                   |
+| `ARCHITECTURE.md`         | Full tech stack decisions and bounded context details |
+| `DOMAIN.md`               | Glossary, UNIMED pricing rules, special cases         |
+| `DECISIONS.md`            | 50 architectural and product decisions with rationale |
+| `NEXT_STEPS.md`           | Phased backlog (Phase 0–6) with effort estimates      |
 | `honorare-brand-guide.md` | Design system: palette, typography, voice             |
 
 When implementing a feature, read the relevant `docs/` section before writing code.

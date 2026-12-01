@@ -522,4 +522,4 @@ Rota: `/admin/recursos/:id/guias`
 | RE-04 ✅ | —       | ✓        | —         | recurso-list/form.spec.ts       |
 | RE-05 ✅ | —       | ✓        | —         | recurso-guias.component.spec.ts |
 
-**Após RE-05:** atualizar `PROXIMOS_PASSOS.md` marcando F3.5 como ✅.
+**Após RE-05:** atualizar `NEXT_STEPS.md` marcando F3.5 como ✅.

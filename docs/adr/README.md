@@ -8,14 +8,14 @@ Written in English, unlike the rest of `docs/`, which is Portuguese. Business co
 keep their Portuguese names (guia, apuração, operadora) per the project's domain-language
 convention.
 
-## Relationship to `DECISOES.md`
+## Relationship to `DECISIONS.md`
 
-`docs/DECISOES.md` is the **complete, terse list** of every binding decision (D-001…),
+`docs/DECISIONS.md` is the **complete, terse list** of every binding decision (D-001…),
 one short paragraph each. An ADR is written only when a decision needs more room than
 that: real context, trade-offs, and the alternatives considered. Most decisions never
 need one.
 
-`DECISOES.md` remains the binding index. ADRs expand on entries there; they do not
+`DECISIONS.md` remains the binding index. ADRs expand on entries there; they do not
 replace them.
 
 ## Index

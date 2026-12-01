@@ -413,7 +413,7 @@ Os erros de compilação TS resultantes guiam o resto da remoção.
 
 ---
 
-### TASK-CASCATA-07 — Documentação (DOMINIO.md + DECISOES.md)
+### TASK-CASCATA-07 — Documentação (DOMAIN.md + DECISIONS.md)
 
 - [x] concluída
 
@@ -423,25 +423,25 @@ Os erros de compilação TS resultantes guiam o resto da remoção.
 
 **Ler (só isto):**
 
-- `docs/DOMINIO.md:60-66` (Via de acesso, PercentualOrdem), `82` (TabelaOrdemOperadora), `124-132`
+- `docs/DOMAIN.md:60-66` (Via de acesso, PercentualOrdem), `82` (TabelaOrdemOperadora), `124-132`
   (atos múltiplos / defaults), `160-166` (ordem dos modifiers).
-- `docs/DECISOES.md` (final do arquivo, para o número da próxima decisão).
+- `docs/DECISIONS.md` (final do arquivo, para o número da próxima decisão).
 
 **Editar:**
 
-- `DOMINIO.md`: reescrever o verbete **PercentualOrdem** (agora é derivado pelo motor por ranking de valor,
+- `DOMAIN.md`: reescrever o verbete **PercentualOrdem** (agora é derivado pelo motor por ranking de valor,
   não mais entrada); remover o verbete **TabelaOrdemOperadora**; reescrever a seção de **atos múltiplos**
   para a cascata única `100/50/40/30/20/10/10` (8º+→10%), agrupada por `(guia, posição)`, ordenada por valor
   base desc, idêntica para mesma/diferente via; ajustar o passo 2 do pipeline de modifiers para "fator
   derivado pelo ranking".
-- `DECISOES.md`: nova decisão (próximo `D-0xx`) — "Cascata de atos múltiplos unificada por valor decrescente,
+- `DECISIONS.md`: nova decisão (próximo `D-0xx`) — "Cascata de atos múltiplos unificada por valor decrescente,
   fixa no motor; `% VIA` do demonstrativo ignorada; `TabelaOrdemOperadora` abolida; vale só para novas
   apurações". Incluir o racional (regras novas da UNIMED informadas pelo cliente).
 
 **Aceite:**
 
-- [ ] `DOMINIO.md` sem menção a `% VIA`/`TabelaOrdemOperadora` como fonte do percentual
-- [ ] nova decisão registrada em `DECISOES.md` com número sequencial e racional
+- [ ] `DOMAIN.md` sem menção a `% VIA`/`TabelaOrdemOperadora` como fonte do percentual
+- [ ] nova decisão registrada em `DECISIONS.md` com número sequencial e racional
 
 **Commit:** `docs: registra cascata de atos múltiplos por valor decrescente (TASK-CASCATA-07)`
 
@@ -455,4 +455,4 @@ Os erros de compilação TS resultantes guiam o resto da remoção.
 - [x] TASK-CASCATA-04 — Recurso ordena por posição → valor → percentual
 - [x] TASK-CASCATA-05 — Abolir `TabelaOrdemOperadora` (backend + migração)
 - [x] TASK-CASCATA-06 — Frontend remove % VIA / atos múltiplos + regenera client
-- [x] TASK-CASCATA-07 — Documentação (DOMINIO.md + DECISOES.md)
+- [x] TASK-CASCATA-07 — Documentação (DOMAIN.md + DECISIONS.md)

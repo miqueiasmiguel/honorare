@@ -1,290 +1,292 @@
 # Honorare — Brand Guide v0.1
 
-> **Status:** rascunho de fundação. Ainda não validado contra cliente real, médicos usuários ou olho profissional de design. Itens marcados `[PROVISÓRIO]` precisam de validação antes de serem tratados como definitivos.
+> **Status:** a foundational draft. Not yet validated against a real customer, physician users, or a professional design eye. Items marked `[PROVISIONAL]` need validation before being treated as final.
 
 ---
 
-## 1. Posicionamento
+## 1. Positioning
 
-### O que Honorare é
-Honorare é o **conta-corrente do médico com a operadora**. Calcula o que cada procedimento deveria pagar, concilia com o que foi efetivamente pago, e identifica divergências passíveis de contestação.
+### What Honorare is
+Honorare is the **physician's running account with the operadora**. It calculates what each procedure should pay, reconciles that against what was actually paid, and identifies discrepancies worth disputing.
 
-### O que Honorare **não** é
-- Não é prontuário eletrônico
-- Não é agenda médica
-- Não é gestão de clínica
-- Não é "saúde" — é **financeiro especializado para médicos**
+### What Honorare is **not**
+- It is not an electronic medical record
+- It is not a medical scheduler
+- It is not clinic management
+- It is not "healthcare" — it is **specialized finance for physicians**
 
-Essa distinção governa toda decisão visual e de copy. Se um elemento (cor, ícone, ilustração, palavra) puxar a marca para "saúde" em vez de "financeiro", está errado.
+That distinction governs every visual and copy decision. If an element (a color, an icon, an illustration, a word) pulls the brand toward "healthcare" instead of "finance", it is wrong.
 
-### Para quem
-Cliente direto: billing companies (empresas que fazem controle de pagamento médico).
-Usuário final: médicos, especialmente cirurgiões e anestesistas atendendo UNIMED.
+### Who it is for
+Direct customer: billing companies (firms that manage medical payment control).
+End user: physicians, especially surgeons and anesthesiologists working with UNIMED.
 
-### Categoria mental
-Honorare está mais próximo de **Conta Azul, Stripe, Wise, Linear** do que de **Doctoralia, iClinic, Memed, Tasy**. A vibe é fintech especializada / produto de produtividade — não software hospitalar.
+### Mental category
+Honorare sits closer to **Conta Azul, Stripe, Wise, Linear** than to **Doctoralia, iClinic, Memed, Tasy**. The vibe is specialized fintech / productivity product — not hospital software.
 
 ---
 
-## 2. Atributos da marca
+## 2. Brand attributes
 
-Definidos em conjunto com o dono do projeto e fixados como bússola para decisões.
+Defined together with the project owner and fixed as a compass for decisions.
 
-| Atributo | Significa | Não significa |
+| Attribute | Means | Does not mean |
 |---|---|---|
-| **Modernidade** | Produto contemporâneo, bem desenhado, atualizado | Trendy, gradiente roxo, ilustrações 3D, "tech jovem" |
-| **Alívio** | "Alguém cuida disso por mim", calma, confiança silenciosa | Fofo, descontraído, mascote, copy "amigável demais" |
-| **Voz direta e clara** | Fala como gente sensata, sem jargão nem firula | Frio robótico, formal jurídico, gíria fintech |
+| **Modernity** | A contemporary, well-designed, up-to-date product | Trendy, purple gradients, 3D illustrations, "young tech" |
+| **Relief** | "Someone is handling this for me", calm, quiet confidence | Cute, casual, a mascot, copy that is "too friendly" |
+| **A direct, clear voice** | Speaks like a sensible person, with no jargon or frills | Robotically cold, legally formal, fintech slang |
 
-**Tensão a gerenciar:** "modernidade" + "alívio" pode virar "moderno calmo" (Linear, Things, Stripe Atlas) ou "moderno energético" (Notion, Figma). Honorare é **moderno calmo**. Sempre.
+**A tension to manage:** "modernity" + "relief" can become "calm modern" (Linear, Things, Stripe Atlas) or "energetic modern" (Notion, Figma). Honorare is **calm modern**. Always.
 
 ---
 
-## 3. Voz e tom
+## 3. Voice and tone
 
-### Princípios de copy
+> The copy examples below are the actual product strings and stay in Portuguese — the product's users are Brazilian physicians and billing operators.
 
-1. **Diga o que importa, depois explique.** "Sua guia foi paga abaixo do esperado. Faltam R$ 340,00 — dá para contestar."
-2. **Não use jargão de design ou tech.** Diga "valor pago", não "amount". Diga "guia", não "claim".
-3. **Não use jargão financeiro inflado.** Diga "diferença", não "divergência financeira material".
-4. **Use português direto.** Frases curtas. Vírgulas em vez de travessões dramáticos.
-5. **Não tente parecer humano demais.** Sem emoji, sem "Oi! 👋", sem exclamações. Médico cirurgião não tem paciência para isso.
-6. **Reconheça o problema antes de oferecer solução.** "Demonstrativo difícil de ler? Esse é o ponto." é melhor do que "Simplifique seu controle financeiro!".
+### Copy principles
 
-### Exemplos lado-a-lado
+1. **Say what matters, then explain.** "Sua guia foi paga abaixo do esperado. Faltam R$ 340,00 — dá para contestar."
+2. **Do not use design or tech jargon.** Say "valor pago", not "amount". Say "guia", not "claim".
+3. **Do not use inflated financial jargon.** Say "diferença", not "divergência financeira material".
+4. **Use plain Portuguese.** Short sentences. Commas instead of dramatic em dashes.
+5. **Do not try to sound too human.** No emoji, no "Oi! 👋", no exclamation marks. A surgeon has no patience for it.
+6. **Acknowledge the problem before offering the solution.** "Demonstrativo difícil de ler? Esse é o ponto." beats "Simplifique seu controle financeiro!".
 
-| ❌ Evitar | ✅ Preferir |
+### Side-by-side examples
+
+| ❌ Avoid | ✅ Prefer |
 |---|---|
 | "Ops! Algo deu errado 😅" | "Não consegui salvar. Tenta de novo?" |
 | "Identificamos uma possível glosa indevida" | "Essa guia foi paga R$ 340 a menos. Dá para contestar." |
 | "Dashboard de Performance Financeira" | "Pagamentos do mês" |
 | "Onboarding completo!" | "Pronto. Seus dados estão configurados." |
 | "Suas guias estão sendo processadas..." | "Calculando." |
-| "Bem-vindo ao Honorare!" | "Bom te ver." (ou nada — vai direto à tela) |
+| "Bem-vindo ao Honorare!" | "Bom te ver." (or nothing — go straight to the screen) |
 
-### Tom em situações específicas
+### Tone in specific situations
 
-- **Erro do usuário:** factual, sem culpar. *"O CPF tem 11 dígitos. Esse veio com 10."*
-- **Erro do sistema:** assume responsabilidade. *"Não consegui carregar suas guias. Já tentamos de novo automaticamente."*
-- **Boa notícia (pagamento conforme):** discreta. *"Conforme: R$ 1.580,00."* — sem emoji, sem "Parabéns!"
-- **Má notícia (divergência):** direta e útil. *"Diferença de R$ 340. Provável: tabela de porte aplicada errada."*
-- **Email/notificação:** assunto descritivo, não-clickbait. *"3 divergências novas em guias de outubro"*, não *"Você precisa ver isso!"*
+- **User error:** factual, no blame. *"O CPF tem 11 dígitos. Esse veio com 10."*
+- **System error:** take responsibility. *"Não consegui carregar suas guias. Já tentamos de novo automaticamente."*
+- **Good news (payment as expected):** understated. *"Conforme: R$ 1.580,00."* — no emoji, no "Parabéns!"
+- **Bad news (a discrepancy):** direct and useful. *"Diferença de R$ 340. Provável: tabela de porte aplicada errada."*
+- **Email/notification:** a descriptive, non-clickbait subject. *"3 divergências novas em guias de outubro"*, not *"Você precisa ver isso!"*
 
 ---
 
-## 4. Paleta de cores
+## 4. Color palette
 
-> **[PROVISÓRIO]** Valores hexadecimais são ponto de partida. Validar em telas reais com dados reais antes de fixar. Especialmente: contraste em mobile, legibilidade em condições de baixa luz, e como a paleta se comporta com tabelas densas de números.
+> **[PROVISIONAL]** The hex values are a starting point. Validate them on real screens with real data before locking them in. Especially: contrast on mobile, legibility in low light, and how the palette behaves with dense tables of numbers.
 
-### Princípio
-Off-white quente ("papel de algodão de boa qualidade"), tinta marrom-quase-preta, acentos terrosos parcimoniosos. Verde e vermelho de status pertencem à mesma família terrosa — não são primários puros.
+### Principle
+A warm off-white ("good cotton paper"), an almost-black brown ink, and sparing earthy accents. The green and red used for status belong to the same earthy family — they are not pure primaries.
 
-### Cores
+### Colors
 
-| Nome | Hex | Uso |
+| Name | Hex | Use |
 |---|---|---|
-| Pergaminho | `#F6F1EA` | Background principal de páginas |
-| Pergaminho claro | `#FBF7F1` | Cards, superfícies elevadas, modais |
-| Tinta | `#1F1B16` | Texto principal. Nunca usar `#000000` |
-| Tinta secundária | `#6B6259` | Labels, metadados, texto auxiliar |
-| Tinta terciária | `#9A8F82` | Placeholders, texto desabilitado |
-| Borda discreta | `#E5DCCC` | Divisões sutis, separadores |
-| Borda média | `#CFC4B0` | Bordas de inputs, tabelas |
-| Terracota (acento da marca) | `#B8593A` | Logo, links importantes, CTA primário. **Parcimônia máxima.** |
-| Terracota escuro | `#8F4329` | Hover/active de terracota |
-| Verde-musgo (positivo) | `#5C7A4E` | "Conforme", "Pago" |
-| Verde-musgo claro | `#E8EFE2` | Background de badges positivas |
-| Ferrugem (negativo) | `#A14B3A` | "Divergência", "Glosa indevida" |
-| Ferrugem claro | `#F4E4DD` | Background de badges negativas |
-| Âmbar (atenção) | `#A8702C` | "Pendente", "Aguardando" |
-| Âmbar claro | `#F2E9D6` | Background de badges de atenção |
+| Pergaminho | `#F6F1EA` | The main page background |
+| Pergaminho claro | `#FBF7F1` | Cards, raised surfaces, modals |
+| Tinta | `#1F1B16` | Main text. Never use `#000000` |
+| Tinta secundária | `#6B6259` | Labels, metadata, supporting text |
+| Tinta terciária | `#9A8F82` | Placeholders, disabled text |
+| Borda discreta | `#E5DCCC` | Subtle divisions, separators |
+| Borda média | `#CFC4B0` | Input and table borders |
+| Terracota (the brand accent) | `#B8593A` | Logo, important links, the primary CTA. **Maximum restraint.** |
+| Terracota escuro | `#8F4329` | Terracotta hover/active |
+| Verde-musgo (positive) | `#5C7A4E` | "Conforme", "Pago" |
+| Verde-musgo claro | `#E8EFE2` | Background of positive badges |
+| Ferrugem (negative) | `#A14B3A` | "Divergência", "Glosa indevida" |
+| Ferrugem claro | `#F4E4DD` | Background of negative badges |
+| Âmbar (attention) | `#A8702C` | "Pendente", "Aguardando" |
+| Âmbar claro | `#F2E9D6` | Background of attention badges |
 
-### Regras de uso
+### Usage rules
 
-- **80% pergaminho + 15% tintas + 5% acentos.** Se acentos passam de 5% da tela, está errado.
-- **Terracota não vai em fundo grande.** É cor de logo, link, CTA primário, ícone destacado. Em fundo grande ela cansa e perde sofisticação.
-- **Nunca verde puro `#00FF00` ou vermelho puro `#FF0000`.** Status fica na família terrosa.
-- **Sem gradientes.** Em nada. Nenhum.
-- **Sem dark mode no MVP.** Designar bem em pergaminho primeiro.
+- **80% pergaminho + 15% inks + 5% accents.** If accents exceed 5% of the screen, it is wrong.
+- **Terracotta does not go on a large background.** It is the color of the logo, links, the primary CTA, a highlighted icon. On a large surface it tires the eye and loses its sophistication.
+- **Never pure green `#00FF00` or pure red `#FF0000`.** Status colors stay in the earthy family.
+- **No gradients.** Anywhere. None.
+- **No dark mode in the MVP.** Design well on pergaminho first.
 
 ---
 
-## 5. Tipografia
+## 5. Typography
 
-### Princípio
-Uma sans-serif moderna bem trabalhada, sem combinação serifa+sans. Números tabulares ativados em qualquer lugar que mostre valor monetário.
+### Principle
+One well-crafted modern sans-serif, with no serif+sans pairing. Tabular numbers enabled anywhere a monetary value is shown.
 
-### Família tipográfica
+### Typeface
 
-**[PROVISÓRIO — escolher 1 das 3 antes de implementar]**
+**[PROVISIONAL — pick 1 of the 3 before implementing]**
 
-#### Opção A — Inter (recomendada para começar)
-- Gratuita, Google Fonts, ampla cobertura latim
-- Excelente para interface, números tabulares maduros
-- Risco: extremamente comum, marca pode parecer "outro SaaS"
+#### Option A — Inter (recommended as a starting point)
+- Free, Google Fonts, broad Latin coverage
+- Excellent for interfaces, mature tabular numbers
+- Risk: extremely common; the brand may look like "just another SaaS"
 
-#### Opção B — Geist
-- Gratuita, criada pela Vercel
-- Mais contemporânea, leve sensação "tech atual"
-- Risco: também já popularizada, e desenhada para tema escuro (verificar em pergaminho)
+#### Option B — Geist
+- Free, created by Vercel
+- More contemporary, a light "current tech" feel
+- Risk: also already popular, and designed for a dark theme (check it on pergaminho)
 
-#### Opção C — IBM Plex Sans
-- Gratuita, Google Fonts
-- Tem caráter próprio, diferencia mais
-- Combina bem com IBM Plex Mono para wordmark e números — possível dupla coesa
-- Risco: peso visual ligeiramente maior, validar em mobile
+#### Option C — IBM Plex Sans
+- Free, Google Fonts
+- Has a character of its own, differentiates more
+- Pairs well with IBM Plex Mono for the wordmark and numbers — a possible cohesive duo
+- Risk: slightly heavier visual weight; validate on mobile
 
-**Recomendação prática:** começar com **IBM Plex Sans + IBM Plex Mono**. Mais distintivo, par tipográfico já desenhado para conviver, gratuito.
+**Practical recommendation:** start with **IBM Plex Sans + IBM Plex Mono**. More distinctive, a type pair already designed to live together, and free.
 
-### Hierarquia
+### Hierarchy
 
-| Nível | Tamanho | Peso | Uso |
+| Level | Size | Weight | Use |
 |---|---|---|---|
-| Display | 32-40px | 600 | Título de página principal |
-| H1 | 24-28px | 600 | Título de seção principal |
-| H2 | 20-22px | 600 | Título de seção secundária |
-| H3 | 16-18px | 600 | Subtítulo |
-| Corpo | 15-16px | 400 | Texto base |
-| Corpo pequeno | 13-14px | 400 | Texto secundário |
-| Label | 12-13px | 500 | Labels de formulário, metadados |
-| Mono (números) | 15-16px | 400 | Valores monetários, IDs, códigos TUSS |
+| Display | 32–40px | 600 | Main page title |
+| H1 | 24–28px | 600 | Main section title |
+| H2 | 20–22px | 600 | Secondary section title |
+| H3 | 16–18px | 600 | Subtitle |
+| Body | 15–16px | 400 | Base text |
+| Small body | 13–14px | 400 | Secondary text |
+| Label | 12–13px | 500 | Form labels, metadata |
+| Mono (numbers) | 15–16px | 400 | Monetary values, IDs, TUSS codes |
 
-### Regras
+### Rules
 
-- **Números monetários sempre em mono ou com `font-variant-numeric: tabular-nums`.** Não-negociável.
-- **Line-height generoso.** 1.5 para corpo, 1.3 para títulos.
-- **Letter-spacing levemente negativo em títulos grandes** (-0.01 a -0.02em). Em corpo, neutro.
-- **Sem maiúsculas em corpo.** Caps só em labels muito específicas e curtas (ex: "TUSS", "CRM").
+- **Monetary numbers always in mono or with `font-variant-numeric: tabular-nums`.** Non-negotiable.
+- **Generous line-height.** 1.5 for body, 1.3 for headings.
+- **Slightly negative letter-spacing on large headings** (-0.01 to -0.02em). Neutral in body text.
+- **No uppercase in body text.** Caps only in very specific, short labels (e.g. "TUSS", "CRM").
 
 ---
 
 ## 6. Logo / Wordmark
 
-### [PROVISÓRIO] Direção
+### [PROVISIONAL] Direction
 
-**Wordmark, sem símbolo.** Resistir explicitamente à tentação de criar ícone abstrato.
+**A wordmark, no symbol.** Explicitly resist the temptation to create an abstract icon.
 
-Direção principal: `honorare` em **lowercase**, em IBM Plex Mono (ou similar monospace de boa qualidade), em terracota `#B8593A` ou tinta `#1F1B16` dependendo do fundo.
+Main direction: `honorare` in **lowercase**, in IBM Plex Mono (or a similar good-quality monospace), in terracotta `#B8593A` or ink `#1F1B16` depending on the background.
 
-Justificativa:
-- Lowercase transmite contemporaneidade sem agressividade
-- Monospace remete a precisão, sistema, código — diferencia instantaneamente de SaaS médico genérico
-- Sem símbolo evita armadilha de ícone que envelhece em 2 anos
-- A palavra "honorare" tem ritmo bom (4 sílabas, termina firme), sustenta wordmark sozinha
+Rationale:
+- Lowercase conveys contemporaneity without aggression
+- Monospace suggests precision, systems, code — it instantly sets the brand apart from generic medical SaaS
+- Having no symbol avoids the trap of an icon that ages in 2 years
+- The word "honorare" has good rhythm (4 syllables, a firm ending) and carries the wordmark on its own
 
-### Versões necessárias
+### Required versions
 
-- **Wordmark primário:** `honorare` em terracota sobre pergaminho
-- **Wordmark monocromático claro:** `honorare` em pergaminho sobre tinta (para fundos escuros, raros)
-- **Wordmark mono escuro:** `honorare` em tinta sobre pergaminho (uso versátil)
-- **Favicon/ícone de app:** primeiro caractere `h` ou monograma, em terracota sobre pergaminho
+- **Primary wordmark:** `honorare` in terracotta on pergaminho
+- **Light monochrome wordmark:** `honorare` in pergaminho on ink (for dark backgrounds, rare)
+- **Dark monochrome wordmark:** `honorare` in ink on pergaminho (versatile use)
+- **Favicon/app icon:** the first character `h` or a monogram, in terracotta on pergaminho
 
-### Não fazer
+### Do not
 
-- Símbolo abstrato (gota, círculo, monograma cubista, "h" estilizado virando coração/cruz)
-- Logo com slogan abaixo (ex: "honorare — gestão financeira médica")
-- Versão colorida com mais de 2 cores
-- Variação "alegre" para datas comemorativas
-
----
-
-## 7. Iconografia
-
-### Princípio
-Ícones lineares, peso uniforme, geometria sóbria. **Nunca ícones de saúde** (estetoscópio, cruz, coração, jaleco, pulso).
-
-### Biblioteca recomendada
-- **Lucide** (gratuita, MIT) — minimalista, peso consistente
-- **Phosphor** (gratuita, MIT) — variação `Regular` ou `Light`
-- **Heroicons** — usar variação outline, evitar solid
-
-### Regras
-- Tamanho padrão: 16px ou 20px
-- Cor padrão: tinta secundária `#6B6259`
-- Peso: 1.5px stroke, **nunca mais grosso que 2px**
-- Sem preenchimentos coloridos
-- Sem badges em cima de ícones (use número ao lado, não bolinha vermelha)
+- An abstract symbol (a droplet, a circle, a cubist monogram, a stylized "h" turning into a heart/cross)
+- A logo with a tagline underneath (e.g. "honorare — gestão financeira médica")
+- A colored version with more than 2 colors
+- A "festive" variation for holidays
 
 ---
 
-## 8. Layout e espaçamento
+## 7. Iconography
 
-### Princípio
-**Densidade calma.** Médico tem que ver muita coisa numa tela (lista de guias, valores, status), mas a tela não pode parecer planilha. Resolver com hierarquia e respiro, não com cor.
+### Principle
+Line icons, uniform weight, sober geometry. **Never healthcare icons** (stethoscope, cross, heart, lab coat, pulse).
 
-### Sistema de espaçamento (escala de 4px)
+### Recommended library
+- **Lucide** (free, MIT) — minimalist, consistent weight
+- **Phosphor** (free, MIT) — the `Regular` or `Light` variant
+- **Heroicons** — use the outline variant, avoid solid
+
+### Rules
+- Default size: 16px or 20px
+- Default color: secondary ink `#6B6259`
+- Weight: 1.5px stroke, **never thicker than 2px**
+- No colored fills
+- No badges on top of icons (use a number beside it, not a red dot)
+
+---
+
+## 8. Layout and spacing
+
+### Principle
+**Calm density.** The physician has to see a lot on one screen (a list of guias, values, statuses), but the screen must not look like a spreadsheet. Solve it with hierarchy and breathing room, not with color.
+
+### Spacing system (4px scale)
 4, 8, 12, 16, 24, 32, 48, 64, 96
 
-### Container e largura
-- Largura máxima de conteúdo: 1200px no admin
-- PWA do médico: full-width até 480px, depois centralizado com 480px
+### Container and width
+- Maximum content width: 1200px in the admin
+- Physician PWA: full-width up to 480px, then centered at 480px
 
-### Componentes-chave
+### Key components
 
-- **Cards:** background pergaminho-claro, borda 1px discreta, raio 8px, sombra mínima ou nenhuma
-- **Inputs:** altura 40px, borda 1px média, raio 6px, focus ring terracota com 30% opacity
-- **Botões primários:** terracota, raio 6px, peso 500
-- **Botões secundários:** outline tinta, fundo transparente
-- **Tabelas:** zebra-striping com pergaminho/pergaminho-claro, **não** linha-de-grade pesada
-- **Status badges:** background da família terrosa, sem borda, peso 500, padding 4px 10px
-
----
-
-## 9. Movimento e animação
-
-### Princípio
-Mínimo. Animação serve à compreensão, nunca à decoração.
-
-### Regras
-- Transições de UI: 150-200ms, easing `ease-out`
-- Sem animação em mudança de tela (o load do dado é o feedback)
-- Sem skeleton loaders animados pulsantes — use texto direto: "Calculando."
-- Sem confetti, parabéns, micro-recompensas
-- Sem hover transforms (escala, rotação)
+- **Cards:** pergaminho-claro background, a subtle 1px border, 8px radius, minimal shadow or none
+- **Inputs:** 40px height, a 1px medium border, 6px radius, a terracotta focus ring at 30% opacity
+- **Primary buttons:** terracotta, 6px radius, weight 500
+- **Secondary buttons:** ink outline, transparent background
+- **Tables:** zebra striping with pergaminho/pergaminho-claro, **not** heavy grid lines
+- **Status badges:** an earthy-family background, no border, weight 500, 4px 10px padding
 
 ---
 
-## 10. Aplicação prática — checklist anti-erro
+## 9. Motion and animation
 
-Antes de aprovar qualquer tela ou material:
+### Principle
+Minimal. Animation serves comprehension, never decoration.
 
-- [ ] Tem ícone de saúde (estetoscópio, cruz, jaleco)? **Remover.**
-- [ ] Tem gradiente? **Remover.**
-- [ ] Texto usa "Ops!", "Hora de...", "Vamos lá!", "Bora!"? **Reescrever.**
-- [ ] Mais de 2 cores além da paleta neutra na tela? **Tirar uma.**
-- [ ] Número monetário em fonte proporcional? **Trocar para tabular.**
-- [ ] Botão primário em verde, azul, roxo? **Voltar para terracota.**
-- [ ] Emoji em texto de produto? **Remover.**
-- [ ] Mascote, ilustração de pessoa, ícone 3D? **Remover.**
-- [ ] Mensagem de sucesso muito comemorativa? **Cortar 50%.**
-- [ ] Mensagem de erro culpando o usuário ("Você esqueceu de...")? **Reescrever em tom factual.**
+### Rules
+- UI transitions: 150–200ms, `ease-out` easing
+- No animation on screen changes (the data loading is the feedback)
+- No pulsing animated skeleton loaders — use plain text: "Calculando."
+- No confetti, congratulations, or micro-rewards
+- No hover transforms (scale, rotation)
 
 ---
 
-## 11. Pendências de validação
+## 10. Practical application — an anti-mistake checklist
 
-Antes de tratar este guia como definitivo:
+Before approving any screen or material:
 
-1. **Testar paleta em telas reais** com dados reais (lista de 50+ guias, tabela densa).
-2. **Testar contraste em mobile** sob luz forte (PWA do médico será usado em hospital, ambulatório, carro).
-3. **Validar voz com 3-5 médicos do cliente.** Mostrar 3 versões de mensagem e perguntar qual prefere e por quê.
-4. **Validar wordmark com olho profissional.** Idealmente um designer de marca por 1-2h, mesmo pago avulso.
-5. **Verificar acessibilidade.** Contraste WCAG AA mínimo. Terracota sobre pergaminho passa? Verde-musgo sobre verde-musgo-claro passa?
-6. **Definir IBM Plex Sans vs Inter vs Geist.** Testar os três no mesmo mockup e decidir.
-
----
-
-## 12. Como usar este guia
-
-### No Claude Design
-Cole as seções 4 (paleta), 5 (tipografia), 6 (logo) e 8 (layout) como contexto inicial do projeto. Adicione o atributo "moderno calmo, voz direta, off-white quente" como descritor de estilo.
-
-### Com designer freelancer
-Envie o guia inteiro como briefing. Peça especificamente para entregar: wordmark final em SVG, sistema de cores documentado em Figma, par tipográfico testado, e 3 telas-chave (login, lista de guias, detalhe de guia).
-
-### No código (Angular)
-Traduzir paleta para CSS variables em `:root`. Tipografia via `@font-face` ou Google Fonts link. Componentes seguindo seção 8. Lucide ou Phosphor como pacote de ícones.
+- [ ] Is there a healthcare icon (stethoscope, cross, lab coat)? **Remove it.**
+- [ ] Is there a gradient? **Remove it.**
+- [ ] Does the text use "Ops!", "Hora de…", "Vamos lá!", "Bora!"? **Rewrite it.**
+- [ ] More than 2 colors beyond the neutral palette on screen? **Take one out.**
+- [ ] A monetary number in a proportional font? **Switch to tabular.**
+- [ ] A primary button in green, blue, or purple? **Back to terracotta.**
+- [ ] Emoji in product text? **Remove it.**
+- [ ] A mascot, an illustration of a person, a 3D icon? **Remove it.**
+- [ ] A success message that celebrates too much? **Cut it by 50%.**
+- [ ] An error message blaming the user ("Você esqueceu de…")? **Rewrite it in a factual tone.**
 
 ---
 
-*Versão 0.1 — rascunho de fundação. Atualizar conforme decisões reais aparecerem.*
+## 11. Validation backlog
+
+Before treating this guide as final:
+
+1. **Test the palette on real screens** with real data (a list of 50+ guias, a dense table).
+2. **Test contrast on mobile** in strong light (the physician PWA will be used in a hospital, a clinic, a car).
+3. **Validate the voice with 3–5 of the customer's physicians.** Show 3 versions of a message and ask which they prefer and why.
+4. **Validate the wordmark with a professional eye.** Ideally a brand designer for 1–2h, even paid one-off.
+5. **Check accessibility.** WCAG AA contrast at minimum. Does terracotta on pergaminho pass? Does verde-musgo on verde-musgo-claro pass?
+6. **Decide between IBM Plex Sans, Inter, and Geist.** Test all three in the same mockup and choose.
+
+---
+
+## 12. How to use this guide
+
+### In Claude Design
+Paste sections 4 (palette), 5 (typography), 6 (logo), and 8 (layout) as the project's initial context. Add the attribute "calm modern, direct voice, warm off-white" as the style descriptor.
+
+### With a freelance designer
+Send the whole guide as the brief. Ask specifically for: the final wordmark in SVG, a color system documented in Figma, a tested type pair, and 3 key screens (login, guia list, guia detail).
+
+### In the code (Angular)
+Translate the palette into CSS variables on `:root`. Typography via `@font-face` or a Google Fonts link. Components following section 8. Lucide or Phosphor as the icon package.
+
+---
+
+*Version 0.1 — a foundational draft. Update it as real decisions appear.*

@@ -472,21 +472,21 @@ pnpm -F admin-web test:ci                # frontend ≥ 80%
 
 Corrigir qualquer falha antes de avançar.
 
-### 5.3 Criar D-041 em `docs/DECISOES.md`
+### 5.3 Criar D-041 em `docs/DECISIONS.md`
 
 > **D-041 — Módulo de Demonstrativo e Conciliação removido**
 > O passo de matching `ItemDemonstrativo ↔ ItemGuia` não agrega valor quando a entrada é manual (D-003).
 > `ValorLiquidado` e `MotivoGlosa` são escritos diretamente em `ItemGuia` — via importação CSV ou edição inline.
 > Não reconstruir.
 
-### 5.4 Atualizar `docs/DOMINIO.md`
+### 5.4 Atualizar `docs/DOMAIN.md`
 
 - `Demonstrativo` → nota: "entidade removida em RC-09; substituído por edição direta em ItemGuia"
 - `ItemDemonstrativo` → idem
 - `Conciliação` → simplificar: "edição direta de ValorLiquidado por ItemGuia"
 - `ItemGuia` → adicionar campo `MotivoGlosa`
 
-### 5.5 Atualizar `docs/PROJETO.md`
+### 5.5 Atualizar `docs/PROJECT.md`
 
 Escopo item #4:
 
@@ -530,6 +530,6 @@ Cliente gerado sem diff manual, testes verdes, docs atualizados.
 | 4      | MODIFY | `guia-list` — botão "Importar CSV"                                                  |
 | 4      | MODIFY | `guia-form` — edição inline `valorLiquidado` + `motivoGlosa`                        |
 | 5      | REGEN  | `pnpm generate-api-client`                                                          |
-| 5      | MODIFY | `docs/DECISOES.md` — D-041                                                          |
-| 5      | MODIFY | `docs/DOMINIO.md` — atualizar entidades removidas                                   |
-| 5      | MODIFY | `docs/PROJETO.md` — atualizar escopo item #4                                        |
+| 5      | MODIFY | `docs/DECISIONS.md` — D-041                                                          |
+| 5      | MODIFY | `docs/DOMAIN.md` — atualizar entidades removidas                                   |
+| 5      | MODIFY | `docs/PROJECT.md` — atualizar escopo item #4                                        |

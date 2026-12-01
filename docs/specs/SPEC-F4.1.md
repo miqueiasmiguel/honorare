@@ -232,4 +232,4 @@ export interface ListarGuiasParams { operadoraId?: string; dataInicio?: string; 
 | M-02 | —                  | PainelComponent + GuiaList | —         | guia-list.spec.ts (7 casos)    |
 | M-03 | —                  | GuiaDetalheComponent       | —         | guia-detalhe.spec.ts (9 casos) |
 
-**Após M-03:** atualizar `PROXIMOS_PASSOS.md` marcando F4.1 como ✅.
+**Após M-03:** atualizar `NEXT_STEPS.md` marcando F4.1 como ✅.

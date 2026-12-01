@@ -3,7 +3,7 @@
 - **Status:** Accepted
 - **Date:** 2026-09-01
 - **Deciders:** Project owner / solo maintainer
-- **Related:** [ADR-0002](./0002-opentelemetry-for-production-diagnosability.md), `docs/DECISOES.md` (D-010, D-013, D-038), `CLAUDE.md` § Testing Philosophy
+- **Related:** [ADR-0002](./0002-opentelemetry-for-production-diagnosability.md), `docs/DECISIONS.md` (D-010, D-013, D-038), `CLAUDE.md` § Testing Philosophy
 
 ## Context
 

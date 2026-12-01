@@ -3,7 +3,7 @@
 - **Status:** Accepted
 - **Date:** 2026-09-01
 - **Deciders:** Project owner / solo maintainer
-- **Related:** [ADR-0001](./0001-tdd-as-an-ai-development-harness.md), `docs/DECISOES.md` (D-010), `CLAUDE.md` § Observability
+- **Related:** [ADR-0001](./0001-tdd-as-an-ai-development-harness.md), `docs/DECISIONS.md` (D-010), `CLAUDE.md` § Observability
 
 ## Context
 

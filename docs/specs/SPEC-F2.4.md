@@ -382,4 +382,4 @@ pnpm generate-api-client
 | UP-01 | ✓       | —        | AddEmailAcessoPrestador | PrestadorCrudTests (11 novos casos)       |
 | UP-02 | —       | ✓        | —                       | prestador-form.spec + prestador-list.spec |
 
-**Após UP-02:** atualizar `PROXIMOS_PASSOS.md` marcando F2.4 como ✅.
+**Após UP-02:** atualizar `NEXT_STEPS.md` marcando F2.4 como ✅.

@@ -49,7 +49,7 @@ Today the billing company that manages these payments does it by hand, in spread
 
 ## Architecture at a glance
 
-A **pragmatic, deliberately un-over-engineered** monorepo. No CQRS, no MediatR, no Repository pattern, no AutoMapper — a direct `service → DbContext` flow, by explicit architectural decision (documented with rationale in [`docs/DECISOES.md`](docs/DECISOES.md)).
+A **pragmatic, deliberately un-over-engineered** monorepo. No CQRS, no MediatR, no Repository pattern, no AutoMapper — a direct `service → DbContext` flow, by explicit architectural decision (documented with rationale in [`docs/DECISIONS.md`](docs/DECISIONS.md)).
 
 ```
 honorare/
@@ -115,7 +115,7 @@ This repo is built to a **zero-tolerance-for-warnings** bar — the same rules r
 - **Multi-tenancy enforced at the data layer.** A global EF Core query filter scopes every operational entity by `TenantId` — it is never bypassed in application code.
 - **Full request observability.** Automatic instrumentation of ASP.NET requests, outbound HTTP, and EF queries; logs carry the active `TraceId` for trace↔log correlation; a global exception handler records exceptions on the active span and returns sanitized responses with precise status-code mapping (422/400/409/500).
 - **Pre-commit gates.** Husky runs lint-staged + commitlint on every commit; CI re-runs the full suite.
-- **Decisions are written down.** 23 architecture/product decisions live in [`docs/DECISOES.md`](docs/DECISOES.md), each with its rationale — including the deliberate choices _not_ to adopt common patterns.
+- **Decisions are written down.** 50 architecture/product decisions live in [`docs/DECISIONS.md`](docs/DECISIONS.md), each with its rationale — including the deliberate choices _not_ to adopt common patterns.
 
 ### CI/CD
 
@@ -163,12 +163,12 @@ Observability UIs once `dev:up` is running:
 
 Product and engineering decisions are documented, not tribal knowledge:
 
-| File                                         | Contents                                             |
-| -------------------------------------------- | ---------------------------------------------------- |
-| [`docs/PROJETO.md`](docs/PROJETO.md)         | Product vision, scope, MVP timeline                  |
-| [`docs/ARQUITETURA.md`](docs/ARQUITETURA.md) | Tech-stack decisions and bounded-context details     |
-| [`docs/DOMINIO.md`](docs/DOMINIO.md)         | Glossary and the full UNIMED pricing rule set        |
-| [`docs/DECISOES.md`](docs/DECISOES.md)       | 23 architectural & product decisions, with rationale |
+| File                                           | Contents                                             |
+| ---------------------------------------------- | ---------------------------------------------------- |
+| [`docs/PROJECT.md`](docs/PROJECT.md)           | Product vision, scope, MVP timeline                  |
+| [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) | Tech-stack decisions and bounded-context details     |
+| [`docs/DOMAIN.md`](docs/DOMAIN.md)             | Glossary and the full UNIMED pricing rule set        |
+| [`docs/DECISIONS.md`](docs/DECISIONS.md)       | 50 architectural & product decisions, with rationale |
 
 ---
 

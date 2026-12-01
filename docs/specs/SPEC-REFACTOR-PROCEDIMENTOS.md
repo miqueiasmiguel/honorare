@@ -448,7 +448,7 @@ pnpm -F admin-web build
 
 ---
 
-## Atualização do PROXIMOS_PASSOS.md
+## Atualização do NEXT_STEPS.md
 
 Adicionar entrada na seção Fase 3 (ou seção dedicada de "Refatorações"):
 

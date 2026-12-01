@@ -451,4 +451,4 @@ Rota: `/admin/demonstrativos/:id/conciliar`
 | DM-04 ✅ | —       | ✓        | —         | demonstrativo-list/form.spec.ts |
 | DM-05 ✅ | —       | ✓        | —         | conciliacao.component.spec.ts   |
 
-**Após DM-05:** atualizar `PROXIMOS_PASSOS.md` marcando F3.4 como ✅.
+**Após DM-05:** atualizar `NEXT_STEPS.md` marcando F3.4 como ✅.

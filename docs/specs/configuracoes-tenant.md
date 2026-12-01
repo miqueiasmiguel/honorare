@@ -18,7 +18,7 @@ nunca os bytes.
 
 - **Decisão de arquitetura já tomada:** `IFileStorage` é a **terceira exceção sancionada** à regra
   "no speculative interfaces" do CLAUDE.md — mesma justificativa do `IGatewayPagamento` (necessidade
-  futura concreta declarada: trocar disco local por S3/Supabase). A TASK-01 registra isso em `docs/DECISOES.md`.
+  futura concreta declarada: trocar disco local por S3/Supabase). A TASK-01 registra isso em `docs/DECISIONS.md`.
 - **Autorização:** todos os endpoints novos ficam sob `/api/v1/admin/tenant` com policy `TenantAccess`
   (TenantAdmin self-service; SaaS admin acessa por herança). O tenant alvo vem **sempre** de
   `ICurrentUser.TenantId` — nunca de parâmetro de rota.
@@ -38,7 +38,7 @@ nunca os bytes.
 - [x] concluída
 
 **Objetivo:** criar a abstração de storage desacoplada, a implementação em disco local, registrar no DI,
-configurar `appsettings` + volume no docker-compose, e registrar a decisão em `docs/DECISOES.md`.
+configurar `appsettings` + volume no docker-compose, e registrar a decisão em `docs/DECISIONS.md`.
 
 **Já no contexto (NÃO reler):** CLAUDE.md, MEMORY.md.
 
@@ -58,7 +58,7 @@ configurar `appsettings` + volume no docker-compose, e registrar a decisão em `
 - `apps/backend/App/Program.cs` — registrar options + `IFileStorage`→`LocalFileStorage` (singleton).
 - `apps/backend/App/appsettings.json` — bloco `Storage`.
 - `infra/docker-compose.yml` — volume nomeado `honorare_storage` montado no serviço `backend` + env var do base path.
-- `docs/DECISOES.md` — nova decisão (D-0xx) sancionando `IFileStorage` como 3ª exceção.
+- `docs/DECISIONS.md` — nova decisão (D-0xx) sancionando `IFileStorage` como 3ª exceção.
 
 **Contrato a criar (forma exata):**
 
@@ -129,7 +129,7 @@ builder.Services.AddSingleton<IFileStorage, LocalFileStorage>();
 
 - [ ] `dotnet build apps/backend/Honorare.slnx` sem warnings
 - [ ] `dotnet test apps/backend/Honorare.slnx` verde
-- [ ] `docs/DECISOES.md` contém a nova decisão sobre `IFileStorage`
+- [ ] `docs/DECISIONS.md` contém a nova decisão sobre `IFileStorage`
 - [ ] `docker-compose.yml` tem o volume `honorare_storage` montado no `backend`
 
 **Commit:** `feat(storage): abstração IFileStorage + LocalFileStorage desacoplado (TASK-TCFG-01)`

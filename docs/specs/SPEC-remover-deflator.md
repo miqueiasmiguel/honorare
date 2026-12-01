@@ -178,12 +178,12 @@ guias/guia-detalhe/guia-detalhe.ts (l.517, l.527) → remover SemDeflator da con
 
 ## Sessão 4 — Docs ✅ concluída
 
-### 4.1 `docs/DECISOES.md`
+### 4.1 `docs/DECISIONS.md`
 
 Adicionar **D-044**: deflator por prestador removido (sempre 100%); emenda a D-038 — deflator
 deixa de ser pré-requisito de criação/importação; `SemTabela`/`Indeterminado` permanecem.
 
-### 4.2 `docs/DOMINIO.md`
+### 4.2 `docs/DOMAIN.md`
 
 - Fórmula `valor_base`: passa a `valor_base = TabelaProcedimento.Valor`.
 - Remover `DeflatorPrestador`, `Deflator (negociado)`, `SemDeflator` das listas/early-exits.

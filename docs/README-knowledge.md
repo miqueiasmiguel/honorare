@@ -1,39 +1,39 @@
-# Knowledge do Project Honorare
+# Honorare Project Knowledge
 
-Este conjunto de documentos é o **contexto destilado** do projeto Honorare. Foi extraído de uma conversa longa de planejamento e organizado para servir como referência em conversas futuras com Claude.
+This set of documents is the **distilled context** of the Honorare project. It was extracted from a long planning conversation and organized to serve as a reference in future conversations with Claude.
 
-## Como Claude deve usar isso
+## How Claude should use it
 
-- **Sempre que perguntado sobre o projeto Honorare**, consultar estes documentos antes de responder.
-- **Não inventar** decisões, regras ou estrutura que não estejam aqui ou no `CLAUDE.md` do repositório.
-- **Tratar `DECISOES.md` como verdade vinculante** salvo se o usuário explicitamente decidir mudar uma delas (e nesse caso, o documento deve ser atualizado).
-- **Tratar `DOMINIO.md` como conhecimento de negócio**, com a ressalva de que regras marcadas com `(verificar)` ainda precisam de confirmação do usuário.
+- **Whenever asked about the Honorare project**, consult these documents before answering.
+- **Do not invent** decisions, rules, or structure that are not here or in the repository's `CLAUDE.md`.
+- **Treat `DECISIONS.md` as binding truth** unless the user explicitly decides to change one of them (and in that case, the document must be updated).
+- **Treat `DOMAIN.md` as business knowledge**, with the caveat that rules marked `(verify)` still need the user's confirmation.
 
-## Os documentos
+## The documents
 
-| Arquivo | Propósito | Quando consultar |
+| File | Purpose | When to consult it |
 |---|---|---|
-| `PROJETO.md` | Visão geral: produto, cliente, escopo do MVP, prazo | Toda conversa nova, para alinhar contexto |
-| `ARQUITETURA.md` | Stack, monorepo, bounded contexts, princípios | Decisões técnicas, estrutura de código |
-| `DOMINIO.md` | Glossário e regras UNIMED | Implementação de cálculo, entidades, validação |
-| `DECISOES.md` | Lista de decisões com justificativa | Antes de propor algo que pareça contrariar uma decisão |
-| `PROXIMOS_PASSOS.md` | Backlog ordenado das fatias | Para saber o que vem depois ou em que fase estamos |
-| `adr/` | ADRs — decisões que precisam de contexto longo, alternativas e trade-offs (em inglês) | Antes de mudar algo que uma ADR justifica |
+| `PROJECT.md` | Overview: product, customer, MVP scope, timeline | Every new conversation, to align on context |
+| `ARCHITECTURE.md` | Stack, monorepo, bounded contexts, principles | Technical decisions, code structure |
+| `DOMAIN.md` | Glossary and UNIMED rules | Calculation implementation, entities, validation |
+| `DECISIONS.md` | The list of decisions with their rationale | Before proposing something that seems to contradict a decision |
+| `NEXT_STEPS.md` | The ordered backlog of slices | To know what comes next or which phase we are in |
+| `adr/` | ADRs — decisions that need long context, alternatives, and trade-offs | Before changing something an ADR justifies |
 
-## Como manter atualizado
+## How to keep it current
 
-Knowledge desatualizado é pior que knowledge ausente. Atualizar quando:
+Outdated knowledge is worse than absent knowledge. Update it when:
 
-- **Decisão muda** → atualizar `DECISOES.md`
-- **Regra de domínio descoberta** → atualizar `DOMINIO.md`
-- **Arquitetura evolui** → atualizar `ARQUITETURA.md`
-- **Fatia concluída** → marcar em `PROXIMOS_PASSOS.md`
-- **Escopo do MVP muda** → atualizar `PROJETO.md`
+- **A decision changes** → update `DECISIONS.md`
+- **A domain rule is discovered** → update `DOMAIN.md`
+- **The architecture evolves** → update `ARCHITECTURE.md`
+- **A slice is completed** → mark it in `NEXT_STEPS.md`
+- **The MVP scope changes** → update `PROJECT.md`
 
-Frequência mínima recomendada: revisar a cada 2 semanas, mesmo sem mudanças aparentes — algumas coisas mudam silenciosamente.
+Recommended minimum frequency: review every 2 weeks, even with no apparent changes — some things change quietly.
 
-## Limites conhecidos
+## Known limits
 
-- Documentos refletem o estado da discussão até a data de criação. Decisões posteriores não estão aqui.
-- Regras UNIMED em `DOMINIO.md` são baseadas em pesquisa pública e devem ser **validadas contra Instrução Geral do Rol Unimed** e contra os 15-20 casos reais antes de tratar como verdade absoluta.
-- Estimativas de prazo em `PROXIMOS_PASSOS.md` assumem desenvolvimento focado solo com Claude Code. Não incluem férias, doença, intercorrências.
+- The documents reflect the state of the discussion as of their creation date. Later decisions are not here.
+- The UNIMED rules in `DOMAIN.md` are based on public research and must be **validated against the Unimed Rol's General Instructions** and against the 15–20 real cases before being treated as absolute truth.
+- The timeline estimates in `NEXT_STEPS.md` assume focused solo development with Claude Code. They do not account for vacations, illness, or interruptions.
